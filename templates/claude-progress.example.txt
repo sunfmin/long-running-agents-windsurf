@@ -1,0 +1,34 @@
+# Project Progress Log
+
+## Session 1 — 2025-11-26
+### What was done:
+- Initialized project structure (React + Express)
+- Created feature_list.json with 85 features
+- Created init.sh for dev environment setup
+- Set up basic routing and layout components
+- Implemented feature #1: App starts and displays landing page
+
+### Current state:
+- Features passing: 1 / 85
+- App status: Running, basic landing page works
+- Next priority: Feature #2 — User signup
+
+### Known issues:
+- None yet
+
+---
+
+## Session 2 — 2025-11-26
+### What was done:
+- Verified feature #1 still works (regression check: OK)
+- Implemented feature #2: User signup
+- Implemented feature #3: User login
+- Fixed CORS issue with API requests
+
+### Current state:
+- Features passing: 3 / 85
+- App status: Running, auth flow works end-to-end
+- Next priority: Feature #4 — Login validation errors
+
+### Known issues:
+- Password reset email not configured yet (feature #12)

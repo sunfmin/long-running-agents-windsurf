@@ -1,0 +1,52 @@
+# Long-Running Agent Discipline
+
+These rules apply to ALL sessions working on this project.
+
+## Core Principles
+
+1. **Incremental progress**: Work on ONE feature at a time. Never try to implement multiple features simultaneously. Finish, test, and commit before moving on.
+
+2. **Feature list is sacred**: `feature_list.json` is the single source of truth.
+   - NEVER remove or edit feature descriptions or test steps
+   - NEVER weaken or delete tests
+   - ONLY change `"passes": false` to `"passes": true` after thorough verification
+   - It is UNACCEPTABLE to remove or edit tests — this leads to missing or buggy functionality
+
+3. **Git discipline**: Commit after every completed feature with descriptive messages. Use git to revert bad changes. Never leave uncommitted work at end of session.
+
+4. **Clean handoffs**: Every session must end with:
+   - All work committed
+   - `claude-progress.txt` updated with session summary
+   - Codebase in a clean, working state (no half-implemented features)
+   - No debug code or console.logs left in
+
+5. **Test before build**: At the start of every session, verify existing features still work before implementing new ones. Fix regressions before adding features.
+
+6. **Progress file**: Always update `claude-progress.txt` at end of session. This is how the next session understands what happened.
+
+## Session Startup Sequence
+
+Every coding session should start by:
+1. `pwd` — confirm working directory
+2. Read `claude-progress.txt` — understand what previous sessions did
+3. Read `feature_list.json` — see current feature status
+4. `git log --oneline -20` — see recent commits
+5. Run `init.sh` — start the dev environment
+6. Quick verification — make sure existing features work
+
+## Code Quality Standards
+
+- Write production-ready code, not prototypes
+- Follow existing code patterns and architecture
+- Add proper error handling
+- Keep functions focused and files well-organized
+- Match the existing code style (indentation, naming, etc.)
+
+## What NOT To Do
+
+- Don't try to one-shot the entire app
+- Don't declare the project "done" prematurely — check feature_list.json
+- Don't leave the codebase in a broken state
+- Don't skip testing — verify features end-to-end as a user would
+- Don't modify feature descriptions or test steps in feature_list.json
+- Don't implement features out of priority order without good reason

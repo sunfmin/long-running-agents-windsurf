@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "category": "functional",
+    "priority": "high",
+    "description": "Application starts and displays the landing page",
+    "steps": [
+      "Run init.sh to start the dev server",
+      "Open the application URL in a browser",
+      "Verify the landing page renders without errors",
+      "Verify the page title is correct"
+    ],
+    "passes": false
+  },
+  {
+    "id": 2,
+    "category": "functional",
+    "priority": "high",
+    "description": "User can sign up with email and password",
+    "steps": [
+      "Navigate to the signup page",
+      "Enter a valid email address",
+      "Enter a password meeting requirements",
+      "Click the signup button",
+      "Verify the user is redirected to the dashboard",
+      "Verify a success message is shown"
+    ],
+    "passes": false
+  },
+  {
+    "id": 3,
+    "category": "functional",
+    "priority": "high",
+    "description": "User can log in with existing credentials",
+    "steps": [
+      "Navigate to the login page",
+      "Enter valid email and password",
+      "Click the login button",
+      "Verify the user is redirected to the dashboard",
+      "Verify the user's name or email appears in the UI"
+    ],
+    "passes": false
+  },
+  {
+    "id": 4,
+    "category": "functional",
+    "priority": "high",
+    "description": "Login form shows validation errors for invalid input",
+    "steps": [
+      "Navigate to the login page",
+      "Leave email field empty and click login",
+      "Verify an error message appears for email",
+      "Enter an invalid email format",
+      "Verify the appropriate error message appears",
+      "Enter valid email but wrong password",
+      "Click login",
+      "Verify an authentication error message appears"
+    ],
+    "passes": false
+  },
+  {
+    "id": 5,
+    "category": "style",
+    "priority": "medium",
+    "description": "Login page has a modern, centered card layout",
+    "steps": [
+      "Navigate to the login page",
+      "Verify the form is centered on the page",
+      "Verify consistent spacing between form elements",
+      "Verify the submit button has a visible hover state",
+      "Verify the page looks correct on mobile viewport (375px)"
+    ],
+    "passes": false
+  },
+  {
+    "id": 6,
+    "category": "functional",
+    "priority": "medium",
+    "description": "Dashboard displays user data after login",
+    "steps": [
+      "Log in with valid credentials",
+      "Verify the dashboard page loads",
+      "Verify user-specific data is displayed",
+      "Verify loading state appears while data is fetching",
+      "Verify the layout is responsive"
+    ],
+    "passes": false
+  },
+  {
+    "id": 7,
+    "category": "functional",
+    "priority": "low",
+    "description": "User can toggle between light and dark mode",
+    "steps": [
+      "Navigate to the application",
+      "Find the theme toggle button",
+      "Click to switch to dark mode",
+      "Verify background and text colors change appropriately",
+      "Refresh the page",
+      "Verify the dark mode preference persists",
+      "Click to switch back to light mode",
+      "Verify colors revert to light theme"
+    ],
+    "passes": false
+  }
+]
